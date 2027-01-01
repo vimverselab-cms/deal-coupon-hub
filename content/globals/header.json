@@ -1,0 +1,53 @@
+{
+  "links": [
+    {
+      "text": "Home",
+      "href": "/",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "For merchants",
+      "href": "/advertise",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Deal",
+      "href": "/deal",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "All deals",
+      "href": "/deals",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Policies",
+      "href": "/policy",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Wallet",
+      "href": "/wallet",
+      "target": null,
+      "rel": null,
+      "title": null
+    }
+  ],
+  "cta": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

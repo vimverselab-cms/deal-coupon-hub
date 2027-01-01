@@ -1,0 +1,38 @@
+{
+  "title": "Tearline — Promo Codes, Store Vouchers & Local Deals in Bangladesh",
+  "description": "Tear-and-copy promo codes, in-store vouchers and free extras from local shops in Dhaka, Chattogram and online. Save coupons to a wallet and claim vouchers on WhatsApp. Sample theme data.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Tearline — Tear here. Save there.",
+    "description": "Tear-and-copy promo codes, in-store vouchers and free extras from local shops in Dhaka, Chattogram and online. Save coupons to a wallet and claim vouchers on WhatsApp. Sample theme data.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Tearline — Tear here. Save there.",
+    "description": "Tear-and-copy promo codes, in-store vouchers and free extras from local shops in Dhaka, Chattogram and online. Save coupons to a wallet and claim vouchers on WhatsApp. Sample theme data."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Tearline",
+    "url": "https://tearline-deals.example/",
+    "description": "A deal and coupon board for local shops in Bangladesh (sample theme content).",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://tearline-deals.example/deals?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FFF4D6\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

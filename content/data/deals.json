@@ -1,0 +1,34 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "All deals",
+  "text2": "✂ The whole board",
+  "text3": "Every deal,",
+  "text4": "one tear",
+  "text5": "away.",
+  "text6": "Filter by counter, area and type. Expired stubs stay hidden unless you ask for them, and nothing here costs anything to copy.",
+  "text7": "Search",
+  "text8": "Type",
+  "text9": "Area",
+  "text10": "Sort",
+  "text11": "Discount style",
+  "text12": "Ending this week",
+  "text13": "Show expired",
+  "text14": "Reset filters",
+  "text15": "No stubs match those filters.",
+  "text16": "Try a wider area, another type, or switch on expired deals. You can also start again from the full board.",
+  "text17": "Clear all filters",
+  "link2": {
+    "text": "See what ends soon",
+    "href": "/#ending",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text18": "All deals are fictional samples for this theme. The shop's own terms always apply at the counter or checkout."
+}

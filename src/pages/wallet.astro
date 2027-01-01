@@ -1,0 +1,188 @@
+---
+// Migrated from wallet.html. Texts, links and images live in content/data/wallet.json.
+import data from '../../content/data/wallet.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/wallet.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"wallet"},"styles":["https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&family=Courier+Prime:wght@400;700&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='dc.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#16130F':'#FFF4D6');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="section-tight halftone" aria-labelledby="wallet-title">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <div class="mt-6 grid gap-10 lg:grid-cols-[1.4fr_.9fr] lg:items-end">
+        <div>
+          <p {...cms.field('text2', 'text', { class: "mono-label" })}>{cms.text('text2')}</p>
+          <h1 id="wallet-title" class="h-display mt-3 !text-[clamp(2.6rem,1.4rem+5vw,5.6rem)]"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <span {...cms.field('text4', 'text', { class: "ink-mark" })}>{cms.text('text4')}</span>.</h1>
+          <p {...cms.field('text5', 'text', { class: "lede mt-5" })}>{cms.text('text5')}</p>
+        </div>
+        <div class="receipt" aria-labelledby="receipt-title">
+          <div class="receipt-head">
+            <p id="receipt-title" {...cms.field('text6', 'text', { class: "font-bold tracking-[.2em]" })}>{cms.text('text6')}</p>
+            <p class="mono-note" id="receipt-date"></p>
+          </div>
+          <div id="wallet-receipt"></div>
+          <p {...cms.field('text7', 'text', { class: "mono-note mt-3" })}>{cms.text('text7')}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight pt-4" aria-label="Saved coupons">
+    <div class="container">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <p class="font-display text-lg font-semibold" id="wallet-count" aria-live="polite"></p>
+        <div class="flex flex-wrap gap-2">
+          <a {...cms.field('link2', 'link', { class: "btn btn-ghost btn-sm" })}><i data-lucide="plus" class="h-4 w-4" aria-hidden="true"></i><span data-cms-text>{cms.text('link2.text')}</span></a>
+          <button type="button" class="btn btn-ghost btn-sm" id="wallet-clear"><i data-lucide="trash-2" class="h-4 w-4" aria-hidden="true"></i><span>Clear wallet</span></button>
+        </div>
+      </div>
+
+      <div id="wallet-empty" class="empty mt-8" hidden>
+        <span class="empty-ico"><i data-lucide="wallet" class="h-8 w-8" aria-hidden="true"></i></span>
+        <h2 {...cms.field('text8', 'text', { class: "h-card" })}>{cms.text('text8')}</h2>
+        <p {...cms.field('text9', 'text', { class: "mono-note mx-auto mt-2 max-w-md" })}>{cms.text('text9')}</p>
+        <div class="mt-6 flex flex-wrap justify-center gap-3">
+          <a {...cms.field('link3', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link3.text')}</span></a>
+          <a {...cms.field('link4', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link4.text')}</span></a>
+        </div>
+      </div>
+
+      <div id="wallet-groups" class="mt-8"></div>
+    </div>
+  </section>
+
+  <section class="section on-butter" id="claim" aria-labelledby="claim-title">
+    <div class="container">
+      <div class="grid gap-10 lg:grid-cols-[.85fr_1.15fr]">
+        <div>
+          <p {...cms.field('text10', 'text', { class: "mono-label" })}>{cms.text('text10')}</p>
+          <h2 id="claim-title" {...cms.field('text11', 'text', { class: "h-section mt-3" })}>{cms.text('text11')}</h2>
+          <p {...cms.field('text12', 'text', { class: "lede mt-5" })}>{cms.text('text12')}</p>
+          <ul class="mt-6 grid gap-3 text-soft">
+            <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-5 w-5 shrink-0 text-leaf-ink" aria-hidden="true"></i><span {...cms.field('text13', 'text')}>{cms.text('text13')}</span></li>
+            <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-5 w-5 shrink-0 text-leaf-ink" aria-hidden="true"></i><span {...cms.field('text14', 'text')}>{cms.text('text14')}</span></li>
+            <li class="flex gap-3"><i data-lucide="check" class="mt-1 h-5 w-5 shrink-0 text-leaf-ink" aria-hidden="true"></i><span {...cms.field('text15', 'text')}>{cms.text('text15')}</span></li>
+          </ul>
+          <div class="mt-8" id="claims-recent" hidden></div>
+        </div>
+
+        <div>
+          <div id="claim-none" class="empty" hidden>
+            <span class="empty-ico"><i data-lucide="store" class="h-8 w-8" aria-hidden="true"></i></span>
+            <h3 {...cms.field('text16', 'text', { class: "h-card" })}>{cms.text('text16')}</h3>
+            <p {...cms.field('text17', 'text', { class: "mono-note mx-auto mt-2 max-w-md" })}>{cms.text('text17')}</p>
+            <a {...cms.field('link5', 'link', { class: "btn btn-primary mt-6" })}><span data-cms-text>{cms.text('link5.text')}</span></a>
+          </div>
+
+          <form id="claim-form" class="panel" novalidate hidden>
+            <div class="error-box mb-5" id="claim-errors" tabindex="-1" hidden></div>
+            <fieldset>
+              <legend class="label"><span {...cms.field('text18', 'text')}>{cms.text('text18')}</span> <small {...cms.field('text19', 'text')}>{cms.text('text19')}</small></legend>
+              <div class="mt-3 grid gap-2" id="claim-picks"></div>
+              <p class="field-error mt-2" data-error-for="deals" hidden></p>
+              <input type="hidden" name="deals" id="f-deals" />
+            </fieldset>
+
+            <div class="mt-6 grid gap-4 sm:grid-cols-2">
+              <div class="field">
+                <label for="f-name" {...cms.field('text20', 'text', { class: "label" })}>{cms.text('text20')}</label>
+                <input id="f-name" name="name" class="input" autocomplete="name" maxlength="60" />
+                <p class="field-error" data-error-for="name" hidden></p>
+              </div>
+              <div class="field">
+                <label for="f-phone" {...cms.field('text21', 'text', { class: "label" })}>{cms.text('text21')}</label>
+                <input id="f-phone" name="phone" class="input" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="01XXXXXXXXX" maxlength="16" />
+                <p class="field-error" data-error-for="phone" hidden></p>
+              </div>
+              <div class="field">
+                <label for="f-area" {...cms.field('text22', 'text', { class: "label" })}>{cms.text('text22')}</label>
+                <select id="f-area" name="area" class="select"></select>
+                <p class="field-error" data-error-for="area" hidden></p>
+              </div>
+              <div class="field">
+                <label for="f-date" {...cms.field('text23', 'text', { class: "label" })}>{cms.text('text23')}</label>
+                <input id="f-date" name="date" class="input" type="date" />
+                <p class="hint" id="date-hint"></p>
+                <p class="field-error" data-error-for="date" hidden></p>
+              </div>
+              <div class="field">
+                <label class="label" for="f-party"><span {...cms.field('text24', 'text')}>{cms.text('text24')}</span> <small {...cms.field('text25', 'text')}>{cms.text('text25')}</small></label>
+                <input id="f-party" name="party" class="input" type="number" inputmode="numeric" min="1" max="30" placeholder="e.g. 4" />
+                <p class="field-error" data-error-for="party" hidden></p>
+              </div>
+              <div class="field sm:col-span-2">
+                <label class="label" for="f-cnote"><span {...cms.field('text26', 'text')}>{cms.text('text26')}</span> <small {...cms.field('text27', 'text')}>{cms.text('text27')}</small></label>
+                <textarea id="f-cnote" name="note" class="textarea" maxlength="240" placeholder="Time you plan to arrive, branch, any question"></textarea>
+                <span class="counter" id="cnote-counter">0 / 240</span>
+              </div>
+            </div>
+
+            <label class="check mt-4"><input type="checkbox" name="consent" id="f-consent" /><span {...cms.field('text28', 'text')}>{cms.text('text28')}</span></label>
+            <p class="field-error" data-error-for="consent" hidden></p>
+
+            <div class="mt-6 flex flex-wrap items-center gap-4">
+              <button type="submit" class="btn btn-primary btn-lg"><i data-lucide="message-circle" class="h-5 w-5" aria-hidden="true"></i><span {...cms.field('text29', 'text')}>{cms.text('text29')}</span></button>
+              <span {...cms.field('text30', 'text', { class: "mono-note" })}>{cms.text('text30')}</span>
+            </div>
+          </form>
+
+          <div id="claim-success" class="panel success" hidden tabindex="-1" aria-live="polite">
+            <div class="flex flex-wrap items-center gap-5">
+              <span class="success-stamp"><span {...cms.field('text31', 'text')}>{cms.text('text31')}</span><br /><span {...cms.field('text32', 'text')}>{cms.text('text32')}</span></span>
+              <div>
+                <p {...cms.field('text33', 'text', { class: "mono-label" })}>{cms.text('text33')}</p>
+                <p class="h-card mt-1 font-mono tracking-[.12em]" id="claim-ref"></p>
+                <p {...cms.field('text34', 'text', { class: "mt-1 text-soft" })}>{cms.text('text34')}</p>
+              </div>
+            </div>
+            <p {...cms.field('text35', 'text', { class: "label mt-6" })}>{cms.text('text35')}</p>
+            <pre class="msg-preview mt-2" id="claim-msg"></pre>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a class="btn btn-leaf" id="claim-open" href="/wallet" target="_blank" rel="noopener"><i data-lucide="message-circle" class="h-4 w-4" aria-hidden="true"></i>Open WhatsApp again</a>
+              <button type="button" class="btn btn-ghost" id="claim-copy"><i data-lucide="copy" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text36', 'text')}>{cms.text('text36')}</span></button>
+              <button type="button" class="btn btn-ghost" id="claim-edit"><i data-lucide="pencil" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text37', 'text')}>{cms.text('text37')}</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="sticky-bar" id="wallet-sticky" aria-label="Wallet actions"></div>
+
+<div class="overlay" id="clear-dialog" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="clear-title">
+  <div class="overlay-scrim" data-close="clear-dialog"></div>
+  <div class="dialog">
+    <p {...cms.field('text38', 'text', { class: "mono-label" })}>{cms.text('text38')}</p>
+    <h2 id="clear-title" {...cms.field('text39', 'text', { class: "h-card mt-2" })}>{cms.text('text39')}</h2>
+    <p {...cms.field('text40', 'text', { class: "mt-3 text-soft" })}>{cms.text('text40')}</p>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <button type="button" class="btn btn-primary" id="confirm-clear"><i data-lucide="trash-2" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text41', 'text')}>{cms.text('text41')}</span></button>
+      <button type="button" data-close="clear-dialog" data-autofocus {...cms.field('text42', 'text', { class: "btn btn-ghost" })}>{cms.text('text42')}</button>
+    </div>
+  </div>
+</div>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/hub.js"></script>
+<script is:inline src="/assets/js/wallet.js"></script>
+
+</BaseLayout>

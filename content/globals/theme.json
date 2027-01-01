@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#D93A24",
+    "primaryContrast": "#FFFFFF",
+    "background": "#FFF4D6",
+    "surface": "#FFFDF6",
+    "surfaceAlt": "#FBE7AE",
+    "text": "#1D1A16",
+    "muted": "#6B6155",
+    "border": "#E8D9AE"
+  },
+  "fonts": {
+    "heading": "'Rubik', 'ui-sans-serif', system-ui, sans-serif",
+    "body": "'Work Sans', 'ui-sans-serif', system-ui, sans-serif"
+  },
+  "radius": "10px",
+  "containerWidth": "82.5rem"
+}

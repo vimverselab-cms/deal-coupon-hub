@@ -1,0 +1,163 @@
+---
+// Migrated from deal.html. Texts, links and images live in content/data/deal.json.
+import data from '../../content/data/deal.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/deal.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"deal"},"styles":["https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&family=Courier+Prime:wght@400;700&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='dc.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#16130F':'#FFF4D6');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="section-tight halftone pb-10" aria-label="Deal">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><a {...cms.field('link2', 'link')}><span data-cms-text>{cms.text('link2.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" id="crumb-name">Deal</span></nav>
+
+      <div id="deal-found" hidden>
+        <div class="mt-6 flex flex-wrap items-center gap-3" id="deal-badges"></div>
+        <div id="deal-hero" class="tear-host mt-5"></div>
+        <p {...cms.field('text1', 'text', { class: "mono-note mt-5" })}>{cms.text('text1')}</p>
+      </div>
+
+      <div id="deal-missing" class="notfound py-16" hidden>
+        <span class="empty-ico"><i data-lucide="ticket-x" class="h-8 w-8" aria-hidden="true"></i></span>
+        <h1 {...cms.field('text2', 'text', { class: "h-section" })}>{cms.text('text2')}</h1>
+        <p {...cms.field('text3', 'text', { class: "lede mx-auto mt-5" })}>{cms.text('text3')}</p>
+        <div class="mt-8 flex flex-wrap justify-center gap-3">
+          <a {...cms.field('link3', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link3.text')}</span></a>
+          <a {...cms.field('link4', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link4.text')}</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight pt-0" id="deal-body" hidden aria-label="Deal details">
+    <div class="container detail-grid">
+      <div class="grid gap-5">
+        <article class="panel-soft" aria-labelledby="howto-title">
+          <p {...cms.field('text4', 'text', { class: "mono-label" })}>{cms.text('text4')}</p>
+          <h2 id="howto-title" {...cms.field('text5', 'text', { class: "h-card mt-2" })}>{cms.text('text5')}</h2>
+          <ol class="howto mt-5" id="howto"></ol>
+        </article>
+
+        <article class="panel-soft" aria-labelledby="terms-title">
+          <p {...cms.field('text6', 'text', { class: "mono-label" })}>{cms.text('text6')}</p>
+          <h2 id="terms-title" {...cms.field('text7', 'text', { class: "h-card mt-2" })}>{cms.text('text7')}</h2>
+          <ul class="info-list mt-3" id="terms"></ul>
+        </article>
+
+        <article class="panel-soft" aria-labelledby="about-title">
+          <p {...cms.field('text8', 'text', { class: "mono-label" })}>{cms.text('text8')}</p>
+          <h2 id="about-title" {...cms.field('text9', 'text', { class: "h-card mt-2" })}>{cms.text('text9')}</h2>
+          <div id="about" class="mt-4"></div>
+        </article>
+
+        <aside class="error-box !border-dashed" aria-label="Disclaimer">
+          <p class="font-semibold"><i data-lucide="info" class="mr-1 inline h-4 w-4 align-[-2px]" aria-hidden="true"></i><span {...cms.field('text10', 'text')}>{cms.text('text10')}</span></p>
+          <p class="mt-1 text-sm"><span {...cms.field('text11', 'text')}>{cms.text('text11')}</span> <a {...cms.field('link5', 'link')}><span data-cms-text>{cms.text('link5.text')}</span></a>.</p>
+        </aside>
+      </div>
+
+      <div class="detail-aside">
+        <div class="photo-frame aspect-[4/3]" id="deal-photo"></div>
+
+        <section class="panel" aria-labelledby="calc-title">
+          <p class="mono-label"><i data-lucide="calculator" class="h-4 w-4" aria-hidden="true"></i> <span {...cms.field('text12', 'text')}>{cms.text('text12')}</span></p>
+          <h2 id="calc-title" {...cms.field('text13', 'text', { class: "h-card mt-2" })}>{cms.text('text13')}</h2>
+          <div id="calc-form" class="mt-4">
+            <div class="field">
+              <label for="calc-bill" {...cms.field('text14', 'text', { class: "label" })}>{cms.text('text14')}</label>
+              <div class="input-money"><input id="calc-bill" type="number" inputmode="numeric" min="0" step="10" class="input" placeholder="e.g. 2500" /></div>
+              <p class="hint" id="calc-hint"></p>
+            </div>
+            <div class="mt-4 flex flex-wrap gap-2" id="calc-quick"></div>
+          </div>
+          <div class="calc-out mt-4" id="calc-out" aria-live="polite"></div>
+          <p {...cms.field('text15', 'text', { class: "mono-note mt-3" })}>{cms.text('text15')}</p>
+        </section>
+
+        <section class="panel-soft" aria-labelledby="report-title">
+          <h2 id="report-title" {...cms.field('text16', 'text', { class: "h-card" })}>{cms.text('text16')}</h2>
+          <p {...cms.field('text17', 'text', { class: "mt-2 text-soft" })}>{cms.text('text17')}</p>
+          <button type="button" class="btn btn-ghost btn-sm mt-4" data-open="report-dialog" aria-controls="report-dialog" aria-expanded="false"><i data-lucide="flag" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text18', 'text')}>{cms.text('text18')}</span></button>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="section on-butter" id="similar-wrap" hidden aria-labelledby="similar-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p {...cms.field('text19', 'text', { class: "mono-label" })}>{cms.text('text19')}</p>
+          <h2 id="similar-title" {...cms.field('text20', 'text', { class: "h-section mt-3" })}>{cms.text('text20')}</h2>
+        </div>
+        <a href="/deals" class="link-arrow" id="similar-more">See the whole board</a>
+      </div>
+      <div class="stub-grid stub-grid--2" id="similar"></div>
+    </div>
+  </section>
+
+  <section class="section-tight" id="recent-wrap" hidden aria-labelledby="recent-title">
+    <div class="container">
+      <h2 id="recent-title" {...cms.field('text21', 'text', { class: "h-card mb-5" })}>{cms.text('text21')}</h2>
+      <div class="rail" id="recent"></div>
+    </div>
+  </section>
+</main>
+
+<div class="sticky-bar" id="deal-sticky" aria-label="Deal actions"></div>
+
+<div class="overlay" id="report-dialog" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="report-dialog-title">
+  <div class="overlay-scrim" data-close="report-dialog"></div>
+  <div class="dialog">
+    <div class="flex items-start justify-between gap-4">
+      <div>
+        <p {...cms.field('text22', 'text', { class: "mono-label" })}>{cms.text('text22')}</p>
+        <h2 id="report-dialog-title" {...cms.field('text23', 'text', { class: "h-card mt-1" })}>{cms.text('text23')}</h2>
+      </div>
+      <button type="button" class="icon-btn" data-close="report-dialog" aria-label="Close"><i data-lucide="x" class="h-5 w-5" aria-hidden="true"></i></button>
+    </div>
+    <p class="mono-note mt-2" id="report-deal"></p>
+    <form id="report-form" class="mt-5 grid gap-4" novalidate>
+      <fieldset class="radio-list">
+        <legend {...cms.field('text24', 'text', { class: "label mb-2" })}>{cms.text('text24')}</legend>
+        <label class="check"><input type="radio" name="issue" value="The code did not work" data-autofocus /><span {...cms.field('text25', 'text')}>{cms.text('text25')}</span></label>
+        <label class="check"><input type="radio" name="issue" value="The shop said the deal has expired" /><span {...cms.field('text26', 'text')}>{cms.text('text26')}</span></label>
+        <label class="check"><input type="radio" name="issue" value="The terms at the shop were different" /><span {...cms.field('text27', 'text')}>{cms.text('text27')}</span></label>
+        <label class="check"><input type="radio" name="issue" value="Something else" /><span {...cms.field('text28', 'text')}>{cms.text('text28')}</span></label>
+        <p class="field-error" data-error-for="issue" hidden></p>
+      </fieldset>
+      <div class="field">
+        <label class="label" for="f-note"><span {...cms.field('text29', 'text')}>{cms.text('text29')}</span> <small {...cms.field('text30', 'text')}>{cms.text('text30')}</small></label>
+        <textarea id="f-note" name="note" class="textarea" maxlength="240" placeholder="Branch, date, what the staff said"></textarea>
+        <span class="counter" id="report-counter">0 / 240</span>
+      </div>
+      <p {...cms.field('text31', 'text', { class: "mono-note" })}>{cms.text('text31')}</p>
+      <div class="flex flex-wrap gap-3">
+        <button type="submit" class="btn btn-primary"><i data-lucide="message-circle" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text32', 'text')}>{cms.text('text32')}</span></button>
+        <button type="button" data-close="report-dialog" {...cms.field('text33', 'text', { class: "btn btn-ghost" })}>{cms.text('text33')}</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/hub.js"></script>
+<script is:inline src="/assets/js/deal.js"></script>
+
+</BaseLayout>

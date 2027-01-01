@@ -1,0 +1,326 @@
+---
+// Migrated from advertise.html. Texts, links and images live in content/data/advertise.json.
+import data from '../../content/data/advertise.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/advertise.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"advertise"},"styles":["https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&family=Courier+Prime:wght@400;700&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='dc.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#16130F':'#FFF4D6');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  
+  <section class="section-tight halftone overflow-hidden" aria-labelledby="adv-title">
+    <span class="hero-burst" aria-hidden="true"></span>
+    <div class="container relative">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <div class="hero-top mt-6">
+        <div>
+          <p {...cms.field('text2', 'text', { class: "mono-label" })}>{cms.text('text2')}</p>
+          <h1 id="adv-title" class="h-display mt-3 !text-[clamp(2.6rem,1.4rem+5.2vw,6rem)]"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span><br /><span {...cms.field('text4', 'text')}>{cms.text('text4')}</span> <span {...cms.field('text5', 'text', { class: "ink-mark" })}>{cms.text('text5')}</span>.</h1>
+        </div>
+        <div class="lg:pb-3">
+          <p {...cms.field('text6', 'text', { class: "lede" })}>{cms.text('text6')}</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a {...cms.field('link2', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link2.text')}</span><i data-lucide="arrow-down" class="h-4 w-4" aria-hidden="true"></i></a>
+            <a {...cms.field('link3', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link3.text')}</span></a>
+          </div>
+        </div>
+      </div>
+      <ul class="facts mt-10 list-none p-0">
+        <li class="fact"><span {...cms.field('text7', 'text', { class: "fact-num" })}>{cms.text('text7')}</span><span {...cms.field('text8', 'text', { class: "mono-note" })}>{cms.text('text8')}</span></li>
+        <li class="fact"><span class="fact-num" id="adv-weeks">1–8</span><span {...cms.field('text9', 'text', { class: "mono-note" })}>{cms.text('text9')}</span></li>
+        <li class="fact"><span class="fact-num" id="adv-lead">2</span><span {...cms.field('text10', 'text', { class: "mono-note" })}>{cms.text('text10')}</span></li>
+        <li class="fact"><span {...cms.field('text11', 'text', { class: "fact-num" })}>{cms.text('text11')}</span><span {...cms.field('text12', 'text', { class: "mono-note" })}>{cms.text('text12')}</span></li>
+      </ul>
+    </div>
+  </section>
+
+  
+  <section class="section-tight" aria-labelledby="why-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p {...cms.field('text13', 'text', { class: "mono-label" })}>{cms.text('text13')}</p>
+          <h2 id="why-title" {...cms.field('text14', 'text', { class: "h-section mt-3" })}>{cms.text('text14')}</h2>
+        </div>
+        <p {...cms.field('text15', 'text', { class: "lede max-w-md" })}>{cms.text('text15')}</p>
+      </div>
+      <ol class="steps list-none p-0">
+        <li class="step">
+          <span {...cms.field('text16', 'text', { class: "step-num" })}>{cms.text('text16')}</span>
+          <span class="step-ico"><i data-lucide="map-pin" class="h-6 w-6" aria-hidden="true"></i></span>
+          <h3 {...cms.field('text17', 'text', { class: "h-card" })}>{cms.text('text17')}</h3>
+          <p {...cms.field('text18', 'text')}>{cms.text('text18')}</p>
+        </li>
+        <li class="step">
+          <span {...cms.field('text19', 'text', { class: "step-num" })}>{cms.text('text19')}</span>
+          <span class="step-ico"><i data-lucide="file-text" class="h-6 w-6" aria-hidden="true"></i></span>
+          <h3 {...cms.field('text20', 'text', { class: "h-card" })}>{cms.text('text20')}</h3>
+          <p {...cms.field('text21', 'text')}>{cms.text('text21')}</p>
+        </li>
+        <li class="step">
+          <span {...cms.field('text22', 'text', { class: "step-num" })}>{cms.text('text22')}</span>
+          <span class="step-ico"><i data-lucide="message-circle" class="h-6 w-6" aria-hidden="true"></i></span>
+          <h3 {...cms.field('text23', 'text', { class: "h-card" })}>{cms.text('text23')}</h3>
+          <p {...cms.field('text24', 'text')}>{cms.text('text24')}</p>
+        </li>
+        <li class="step">
+          <span {...cms.field('text25', 'text', { class: "step-num" })}>{cms.text('text25')}</span>
+          <span class="step-ico"><i data-lucide="calendar-range" class="h-6 w-6" aria-hidden="true"></i></span>
+          <h3 {...cms.field('text26', 'text', { class: "h-card" })}>{cms.text('text26')}</h3>
+          <p {...cms.field('text27', 'text')}>{cms.text('text27')}</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  
+  <section class="section on-butter" id="packages" aria-labelledby="pkg-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p {...cms.field('text28', 'text', { class: "mono-label" })}>{cms.text('text28')}</p>
+          <h2 id="pkg-title" {...cms.field('text29', 'text', { class: "h-section mt-3" })}>{cms.text('text29')}</h2>
+        </div>
+        <p {...cms.field('text30', 'text', { class: "mono-note max-w-sm" })}>{cms.text('text30')}</p>
+      </div>
+      <div class="grid gap-6 md:grid-cols-3" id="pkg-grid"></div>
+      <div class="panel-soft mt-10">
+        <h3 {...cms.field('text31', 'text', { class: "h-card" })}>{cms.text('text31')}</h3>
+        <div class="mt-4 grid gap-3 md:grid-cols-3" id="addon-list"></div>
+        <p class="mono-note mt-4" id="discount-note"></p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="builder" aria-labelledby="builder-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p {...cms.field('text32', 'text', { class: "mono-label" })}>{cms.text('text32')}</p>
+          <h2 id="builder-title" {...cms.field('text33', 'text', { class: "h-section mt-3" })}>{cms.text('text33')}</h2>
+        </div>
+        <p {...cms.field('text34', 'text', { class: "lede max-w-md" })}>{cms.text('text34')}</p>
+      </div>
+
+      <div class="detail-grid">
+        <div>
+          <form id="listing-form" class="panel" novalidate>
+            <div class="error-box mb-6" id="listing-errors" tabindex="-1" hidden></div>
+
+            <fieldset class="grid gap-4">
+              <legend {...cms.field('text35', 'text', { class: "mono-label mb-4" })}>{cms.text('text35')}</legend>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div class="field">
+                  <label for="f-business" {...cms.field('text36', 'text', { class: "label" })}>{cms.text('text36')}</label>
+                  <input id="f-business" name="business" class="input" autocomplete="organization" maxlength="60" />
+                  <p class="field-error" data-error-for="business" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="f-contact" {...cms.field('text37', 'text', { class: "label" })}>{cms.text('text37')}</label>
+                  <input id="f-contact" name="contact" class="input" autocomplete="name" maxlength="60" />
+                  <p class="field-error" data-error-for="contact" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="f-phone" {...cms.field('text38', 'text', { class: "label" })}>{cms.text('text38')}</label>
+                  <input id="f-phone" name="phone" class="input" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="01XXXXXXXXX" maxlength="16" />
+                  <p class="field-error" data-error-for="phone" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="label" for="f-email"><span {...cms.field('text39', 'text')}>{cms.text('text39')}</span> <small {...cms.field('text40', 'text')}>{cms.text('text40')}</small></label>
+                  <input id="f-email" name="email" class="input" type="email" inputmode="email" autocomplete="email" maxlength="80" placeholder="you@shop.example" />
+                  <p class="field-error" data-error-for="email" hidden></p>
+                </div>
+                <div class="field sm:col-span-2">
+                  <label for="f-category" {...cms.field('text41', 'text', { class: "label" })}>{cms.text('text41')}</label>
+                  <select id="f-category" name="category" class="select"></select>
+                  <p class="field-error" data-error-for="category" hidden></p>
+                </div>
+              </div>
+              <fieldset>
+                <legend class="label"><span {...cms.field('text42', 'text')}>{cms.text('text42')}</span> <small {...cms.field('text43', 'text')}>{cms.text('text43')}</small></legend>
+                <div class="mt-3 flex flex-wrap gap-2" id="f-areas"></div>
+                <input type="hidden" name="areas" id="f-areas-value" />
+                <p class="field-error mt-2" data-error-for="areas" hidden></p>
+              </fieldset>
+            </fieldset>
+
+            <hr class="my-8 border-0 border-t-2 border-dashed border-line" />
+
+            <fieldset class="grid gap-4">
+              <legend {...cms.field('text44', 'text', { class: "mono-label mb-4" })}>{cms.text('text44')}</legend>
+              <div class="field">
+                <div class="flex items-baseline justify-between gap-3">
+                  <label for="f-headline" {...cms.field('text45', 'text', { class: "label" })}>{cms.text('text45')}</label>
+                  <span class="counter" id="headline-counter">0 / 60</span>
+                </div>
+                <input id="f-headline" name="headline" class="input" maxlength="60" placeholder="e.g. 20% off family platters on weeknights" />
+                <p class="field-error" data-error-for="headline" hidden></p>
+              </div>
+              <fieldset>
+                <legend {...cms.field('text46', 'text', { class: "label" })}>{cms.text('text46')}</legend>
+                <div class="mt-3 grid gap-3 sm:grid-cols-3">
+                  <label class="choice"><input type="radio" name="type" value="code" checked /><span class="choice-body"><span class="choice-tick" aria-hidden="true"><i data-lucide="check" class="h-4 w-4"></i></span><span {...cms.field('text47', 'text', { class: "font-display font-semibold" })}>{cms.text('text47')}</span><span {...cms.field('text48', 'text', { class: "hint" })}>{cms.text('text48')}</span></span></label>
+                  <label class="choice"><input type="radio" name="type" value="instore" /><span class="choice-body"><span class="choice-tick" aria-hidden="true"><i data-lucide="check" class="h-4 w-4"></i></span><span {...cms.field('text49', 'text', { class: "font-display font-semibold" })}>{cms.text('text49')}</span><span {...cms.field('text50', 'text', { class: "hint" })}>{cms.text('text50')}</span></span></label>
+                  <label class="choice"><input type="radio" name="type" value="nocode" /><span class="choice-body"><span class="choice-tick" aria-hidden="true"><i data-lucide="check" class="h-4 w-4"></i></span><span {...cms.field('text51', 'text', { class: "font-display font-semibold" })}>{cms.text('text51')}</span><span {...cms.field('text52', 'text', { class: "hint" })}>{cms.text('text52')}</span></span></label>
+                </div>
+              </fieldset>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div class="field">
+                  <label for="f-style" {...cms.field('text53', 'text', { class: "label" })}>{cms.text('text53')}</label>
+                  <select id="f-style" name="style" class="select">
+                    <option value="percent">Percent off</option>
+                    <option value="flat">Flat taka off</option>
+                    <option value="bogo">Buy one, get one</option>
+                    <option value="freebie">Free extra</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label class="label" for="f-value" id="value-label">Percent off</label>
+                  <input id="f-value" name="value" class="input" inputmode="numeric" maxlength="40" placeholder="e.g. 20" />
+                  <p class="hint" id="value-hint"></p>
+                  <p class="field-error" data-error-for="value" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="label" for="f-min"><span {...cms.field('text54', 'text')}>{cms.text('text54')}</span> <small {...cms.field('text55', 'text')}>{cms.text('text55')}</small></label>
+                  <div class="input-money"><input id="f-min" name="minSpend" class="input" type="number" inputmode="numeric" min="0" step="50" placeholder="e.g. 1500" /></div>
+                  <p class="field-error" data-error-for="minSpend" hidden></p>
+                </div>
+                <div class="field" id="code-field">
+                  <label class="label" for="f-code"><span {...cms.field('text56', 'text')}>{cms.text('text56')}</span> <small {...cms.field('text57', 'text')}>{cms.text('text57')}</small></label>
+                  <input id="f-code" name="code" class="input font-mono uppercase tracking-[.14em]" maxlength="14" autocomplete="off" placeholder="e.g. EMBER20" />
+                  <p class="field-error" data-error-for="code" hidden></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <hr class="my-8 border-0 border-t-2 border-dashed border-line" />
+
+            <fieldset class="grid gap-5">
+              <legend {...cms.field('text58', 'text', { class: "mono-label mb-4" })}>{cms.text('text58')}</legend>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div class="field">
+                  <label for="f-start" {...cms.field('text59', 'text', { class: "label" })}>{cms.text('text59')}</label>
+                  <input id="f-start" name="start" class="input" type="date" />
+                  <p class="hint" id="start-hint"></p>
+                  <p class="field-error" data-error-for="start" hidden></p>
+                </div>
+                <div class="field">
+                  <span id="weeks-label" {...cms.field('text60', 'text', { class: "label" })}>{cms.text('text60')}</span>
+                  <div class="flex flex-wrap items-center gap-3">
+                    <div class="stepper" role="group" aria-labelledby="weeks-label">
+                      <button type="button" data-weeks="-1" aria-label="One week fewer"><i data-lucide="minus" class="h-4 w-4" aria-hidden="true"></i></button>
+                      <output id="weeks-out" aria-live="polite">2</output>
+                      <button type="button" data-weeks="1" aria-label="One week more"><i data-lucide="plus" class="h-4 w-4" aria-hidden="true"></i></button>
+                    </div>
+                    <span class="mono-note" id="weeks-end"></span>
+                  </div>
+                  <input type="hidden" name="weeks" id="f-weeks" value="2" />
+                </div>
+              </div>
+              <fieldset>
+                <legend {...cms.field('text61', 'text', { class: "label" })}>{cms.text('text61')}</legend>
+                <div class="mt-3 grid gap-3 sm:grid-cols-3" id="f-packages"></div>
+              </fieldset>
+              <fieldset>
+                <legend class="label"><span {...cms.field('text62', 'text')}>{cms.text('text62')}</span> <small {...cms.field('text63', 'text')}>{cms.text('text63')}</small></legend>
+                <div class="mt-3 grid gap-2" id="f-addons"></div>
+              </fieldset>
+              <div class="field">
+                <div class="flex items-baseline justify-between gap-3">
+                  <label class="label" for="f-lnote"><span {...cms.field('text64', 'text')}>{cms.text('text64')}</span> <small {...cms.field('text65', 'text')}>{cms.text('text65')}</small></label>
+                  <span class="counter" id="lnote-counter">0 / 240</span>
+                </div>
+                <textarea id="f-lnote" name="note" class="textarea" maxlength="240" placeholder="Branches, days the offer does not work, questions for the team"></textarea>
+              </div>
+            </fieldset>
+
+            <label class="check mt-6"><input type="checkbox" name="consent" id="f-lconsent" /><span {...cms.field('text66', 'text')}>{cms.text('text66')}</span></label>
+            <p class="field-error" data-error-for="consent" hidden></p>
+
+            <div class="mt-6 flex flex-wrap items-center gap-4">
+              <button type="submit" class="btn btn-primary btn-lg"><i data-lucide="message-circle" class="h-5 w-5" aria-hidden="true"></i><span {...cms.field('text67', 'text')}>{cms.text('text67')}</span></button>
+              <button type="button" class="btn btn-ghost btn-sm" id="listing-reset"><i data-lucide="rotate-ccw" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text68', 'text')}>{cms.text('text68')}</span></button>
+            </div>
+          </form>
+
+          <div id="listing-success" class="panel success" hidden tabindex="-1" aria-live="polite">
+            <div class="flex flex-wrap items-center gap-5">
+              <span class="success-stamp"><span {...cms.field('text69', 'text')}>{cms.text('text69')}</span><br /><span {...cms.field('text70', 'text')}>{cms.text('text70')}</span></span>
+              <div>
+                <p {...cms.field('text71', 'text', { class: "mono-label" })}>{cms.text('text71')}</p>
+                <p class="h-card mt-1 font-mono tracking-[.12em]" id="listing-ref"></p>
+                <p {...cms.field('text72', 'text', { class: "mt-1 text-soft" })}>{cms.text('text72')}</p>
+              </div>
+            </div>
+            <p {...cms.field('text73', 'text', { class: "label mt-6" })}>{cms.text('text73')}</p>
+            <pre class="msg-preview mt-2" id="listing-msg"></pre>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a class="btn btn-leaf" id="listing-open" href="/advertise" target="_blank" rel="noopener"><i data-lucide="message-circle" class="h-4 w-4" aria-hidden="true"></i>Open WhatsApp again</a>
+              <button type="button" class="btn btn-ghost" id="listing-copy"><i data-lucide="copy" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text74', 'text')}>{cms.text('text74')}</span></button>
+              <button type="button" class="btn btn-ghost" id="listing-edit"><i data-lucide="pencil" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text75', 'text')}>{cms.text('text75')}</span></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="detail-aside">
+          <div>
+            <p {...cms.field('text76', 'text', { class: "mono-label mb-3" })}>{cms.text('text76')}</p>
+            <div id="listing-preview" class="stub-grid" aria-live="off"></div>
+            <p {...cms.field('text77', 'text', { class: "mono-note mt-3" })}>{cms.text('text77')}</p>
+          </div>
+          <div class="receipt" aria-labelledby="quote-title">
+            <div class="receipt-head">
+              <p id="quote-title" {...cms.field('text78', 'text', { class: "font-bold tracking-[.2em]" })}>{cms.text('text78')}</p>
+              <p class="mono-note" id="quote-date"></p>
+            </div>
+            <div id="quote-lines" aria-live="polite"></div>
+            <p {...cms.field('text79', 'text', { class: "mono-note mt-3" })}>{cms.text('text79')}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section-tight ink-band" aria-labelledby="process-title">
+    <div class="container">
+      <div class="grid gap-10 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
+        <div>
+          <p {...cms.field('text80', 'text', { class: "mono-label mono-label--light" })}>{cms.text('text80')}</p>
+          <h2 id="process-title" {...cms.field('text81', 'text', { class: "h-section mt-3" })}>{cms.text('text81')}</h2>
+          <p class="lede mt-5"><span {...cms.field('text82', 'text')}>{cms.text('text82')}</span> <a {...cms.field('link4', 'link', { class: "underline" })}><span data-cms-text>{cms.text('link4.text')}</span></a> <span {...cms.field('text83', 'text')}>{cms.text('text83')}</span></p>
+        </div>
+        <ol class="grid gap-3 list-none p-0">
+          <li class="alert-card flex gap-4"><span {...cms.field('text84', 'text', { class: "mono-label mono-label--light" })}>{cms.text('text84')}</span><span {...cms.field('text85', 'text')}>{cms.text('text85')}</span></li>
+          <li class="alert-card flex gap-4"><span {...cms.field('text86', 'text', { class: "mono-label mono-label--light" })}>{cms.text('text86')}</span><span {...cms.field('text87', 'text')}>{cms.text('text87')}</span></li>
+          <li class="alert-card flex gap-4"><span {...cms.field('text88', 'text', { class: "mono-label mono-label--light" })}>{cms.text('text88')}</span><span {...cms.field('text89', 'text')}>{cms.text('text89')}</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="sticky-bar is-on" id="listing-sticky" aria-label="Quote total"></div>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/hub.js"></script>
+<script is:inline src="/assets/js/advertise.js"></script>
+
+</BaseLayout>

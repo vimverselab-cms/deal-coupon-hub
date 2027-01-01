@@ -1,0 +1,37 @@
+{
+  "title": "All Deals — Codes, Vouchers & Offers by Category | Tearline",
+  "description": "Browse every sample deal by category, area and type: online promo codes, in-store vouchers and no-code offers. Filter, sort by saving or ending date, and save coupons to your wallet.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "All Deals — Codes, Vouchers & Offers by Category | Tearline",
+    "description": "Browse every sample deal by category, area and type: online promo codes, in-store vouchers and no-code offers. Filter, sort by saving or ending date, and save coupons to your wallet.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "All Deals — Codes, Vouchers & Offers by Category | Tearline",
+    "description": "Browse every sample deal by category, area and type: online promo codes, in-store vouchers and no-code offers. Filter, sort by saving or ending date, and save coupons to your wallet."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "All deals on Tearline",
+    "description": "Sample deals from fictional local merchants, grouped by category.",
+    "mainEntity": {
+      "@type": "ItemList",
+      "name": "Deals",
+      "itemListOrder": "https://schema.org/ItemListUnordered"
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FFF4D6\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

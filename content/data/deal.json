@@ -1,0 +1,70 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link2": {
+    "text": "All deals",
+    "href": "/deals",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Sample deal from a fictional shop. The shop's own terms apply at the counter or checkout.",
+  "text2": "This stub has been torn off the board.",
+  "text3": "The link may be old or mistyped. The deal could have been removed by the shop. Everything else on the board is still here.",
+  "link3": {
+    "text": "Browse all deals",
+    "href": "/deals",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Ending soon",
+    "href": "/#ending",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Step by step",
+  "text5": "How to redeem",
+  "text6": "The small print",
+  "text7": "Terms",
+  "text8": "The shop",
+  "text9": "About the merchant",
+  "text10": "Sample data",
+  "text11": "This deal, its code and its shop are fictional samples for the theme. On a live site, the merchant decides at the till whether a code applies. Tearline never takes payment. Read more in",
+  "link5": {
+    "text": "deal accuracy",
+    "href": "/policy#disclaimer",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text12": "Savings check",
+  "text13": "What would it save on your bill?",
+  "text14": "Your bill before the discount",
+  "text15": "An estimate from the sample terms. The shop's bill is final.",
+  "text16": "Code refused at the till?",
+  "text17": "Tell us what happened. It opens a WhatsApp message to our desk with the deal and code filled in.",
+  "text18": "Report a problem",
+  "text19": "✂ Next stub",
+  "text20": "More like this.",
+  "text21": "Recently viewed on this device",
+  "text22": "⚠ Report",
+  "text23": "What went wrong?",
+  "text24": "Issue",
+  "text25": "The code did not work",
+  "text26": "The shop said it has expired",
+  "text27": "The terms at the shop were different",
+  "text28": "Something else",
+  "text29": "What happened?",
+  "text30": "(optional)",
+  "text31": "Nothing is stored here. The report is only sent if you press send in WhatsApp.",
+  "text32": "Send on WhatsApp",
+  "text33": "Cancel"
+}

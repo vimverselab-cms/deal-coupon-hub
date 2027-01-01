@@ -1,0 +1,120 @@
+---
+// Migrated from deals.html. Texts, links and images live in content/data/deals.json.
+import data from '../../content/data/deals.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/deals.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"deals"},"styles":["https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600;700&family=Courier+Prime:wght@400;700&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='dc.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#16130F':'#FFF4D6');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <section class="section-tight halftone pb-8" aria-labelledby="deals-title">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></nav>
+      <div class="mt-6 flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <p {...cms.field('text2', 'text', { class: "mono-label" })}>{cms.text('text2')}</p>
+          <h1 id="deals-title" class="h-display mt-3 !text-[clamp(2.5rem,1.4rem+4.6vw,5.2rem)]"><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span> <span {...cms.field('text4', 'text', { class: "ink-mark" })}>{cms.text('text4')}</span> <span {...cms.field('text5', 'text')}>{cms.text('text5')}</span></h1>
+        </div>
+        <p {...cms.field('text6', 'text', { class: "lede max-w-md" })}>{cms.text('text6')}</p>
+      </div>
+      <div id="store-band" class="mt-10" hidden></div>
+    </div>
+  </section>
+
+  <section class="pb-24" aria-label="Deal filters and results">
+    <div class="container">
+      <form id="filters" class="panel-soft" role="search" aria-label="Filter deals">
+        <div class="filter-bar">
+          <div class="field">
+            <label for="f-q" {...cms.field('text7', 'text', { class: "label" })}>{cms.text('text7')}</label>
+            <div class="relative">
+              <i data-lucide="search" class="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-muted" aria-hidden="true"></i>
+              <input id="f-q" name="q" type="search" class="input pl-10" placeholder="Shop, dish, product or code" autocomplete="off" enterkeyhint="search" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-type" {...cms.field('text8', 'text', { class: "label" })}>{cms.text('text8')}</label>
+            <select id="f-type" name="type" class="select">
+              <option value="">All types</option>
+              <option value="code">Online code</option>
+              <option value="instore">In-store voucher</option>
+              <option value="nocode">No code needed</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-area" {...cms.field('text9', 'text', { class: "label" })}>{cms.text('text9')}</label>
+            <select id="f-area" name="area" class="select"><option value="">All areas</option></select>
+          </div>
+          <div class="field">
+            <label for="f-sort" {...cms.field('text10', 'text', { class: "label" })}>{cms.text('text10')}</label>
+            <select id="f-sort" name="sort" class="select">
+              <option value="ending">Ending soonest</option>
+              <option value="saving">Biggest saving</option>
+              <option value="newest">Newest</option>
+              <option value="az">A to Z</option>
+            </select>
+          </div>
+        </div>
+        <div class="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2">
+          <div class="field min-w-[200px]">
+            <label for="f-style" {...cms.field('text11', 'text', { class: "label sr-only" })}>{cms.text('text11')}</label>
+            <select id="f-style" name="style" class="select">
+              <option value="">Any discount style</option>
+              <option value="percent">Percent off</option>
+              <option value="flat">Flat taka off</option>
+              <option value="bogo">Buy one, get one</option>
+              <option value="freebie">Free extra</option>
+            </select>
+          </div>
+          <label class="check"><input type="checkbox" id="f-week" name="week" /><span {...cms.field('text12', 'text')}>{cms.text('text12')}</span></label>
+          <label class="check"><input type="checkbox" id="f-expired" name="expired" /><span {...cms.field('text13', 'text')}>{cms.text('text13')}</span></label>
+          <button type="button" class="btn btn-ghost btn-sm ml-auto" id="f-reset"><i data-lucide="rotate-ccw" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text14', 'text')}>{cms.text('text14')}</span></button>
+        </div>
+      </form>
+
+      <div class="cat-tabs mt-8" id="deal-tabs" role="tablist" aria-label="Deal categories"></div>
+
+      <div class="mt-2 flex flex-wrap items-center justify-between gap-3">
+        <p class="font-display text-lg font-semibold" id="result-count" aria-live="polite">Loading deals…</p>
+        <div class="active-chips" id="active-chips"></div>
+      </div>
+
+      <div id="deal-grid" class="stub-grid stub-grid--2 mt-6" role="tabpanel" aria-labelledby="result-count"></div>
+
+      <div id="deal-empty" class="empty mt-6" hidden>
+        <span class="empty-ico"><i data-lucide="scissors" class="h-8 w-8" aria-hidden="true"></i></span>
+        <h2 {...cms.field('text15', 'text', { class: "h-card" })}>{cms.text('text15')}</h2>
+        <p {...cms.field('text16', 'text', { class: "mono-note mx-auto mt-2 max-w-md" })}>{cms.text('text16')}</p>
+        <div class="mt-6 flex flex-wrap justify-center gap-3">
+          <button type="button" id="empty-reset" {...cms.field('text17', 'text', { class: "btn btn-primary" })}>{cms.text('text17')}</button>
+          <a {...cms.field('link2', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link2.text')}</span></a>
+        </div>
+        <div class="mt-6 flex flex-wrap justify-center gap-2" id="empty-suggest"></div>
+      </div>
+
+      <p {...cms.field('text18', 'text', { class: "mono-note mt-10" })}>{cms.text('text18')}</p>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/hub.js"></script>
+<script is:inline src="/assets/js/deals.js"></script>
+
+</BaseLayout>

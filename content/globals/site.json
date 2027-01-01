@@ -1,0 +1,16 @@
+{
+  "name": "Tearline",
+  "tagline": "Tear here. Save there.",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Tearline",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "hello@tearline-deals.example",
+  "phone": "01712-000015",
+  "address": "Level 3, Kolpona Arcade, Road 27, Dhanmondi, Dhaka 1209",
+  "social": []
+}

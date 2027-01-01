@@ -1,0 +1,43 @@
+{
+  "title": "List Your Deal — Placement Packages & Quote | Tearline for Merchants",
+  "description": "Put your shop's offer on Tearline. Compare Listing, Featured and Homepage hero packages, build a listing with a live quote and send it to our sales team on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "List Your Deal — Placement Packages & Quote | Tearline for Merchants",
+    "description": "Put your shop's offer on Tearline. Compare Listing, Featured and Homepage hero packages, build a listing with a live quote and send it to our sales team on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "List Your Deal — Placement Packages & Quote | Tearline for Merchants",
+    "description": "Put your shop's offer on Tearline. Compare Listing, Featured and Homepage hero packages, build a listing with a live quote and send it to our sales team on WhatsApp."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Deal listing and promotion",
+    "provider": {
+      "@type": "Organization",
+      "name": "Tearline"
+    },
+    "areaServed": "BD",
+    "offers": {
+      "@type": "AggregateOffer",
+      "priceCurrency": "BDT",
+      "lowPrice": "1500",
+      "highPrice": "9000",
+      "description": "Sample weekly rates excluding VAT"
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#FFF4D6\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}
