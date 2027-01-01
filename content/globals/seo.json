@@ -1,6 +1,6 @@
 {
   "siteName": "Tearline",
-  "titleTemplate": "%s · Tearline",
+  "titleTemplate": "%s",
   "defaultImage": "/og-default.png",
   "defaultImageAlt": "Tearline",
   "locale": "en_US",
